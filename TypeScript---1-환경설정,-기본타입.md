@@ -31,7 +31,7 @@ const foo: string = 7; // Type 'number' is not assignable to type 'string'.
 단, 암묵적으로 할당하는 방법은 변수의 선언과 할당을 동시에 해야 유효하며,  
 선언과 할당을 나눠서 진행하면 다른 타입으로 재할당 하더라도 에러가 발생하지 않게 된다.
 
-> let foo; // type any
+> let foo; // let foo: any
 > foo = 3;  
 > foo = "foo";
 
